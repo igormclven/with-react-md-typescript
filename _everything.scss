@@ -1,0 +1,12 @@
+@use "@react-md/core/colors";
+
+@forward "@react-md/core" with (
+  $color-scheme: light,
+  $disable-default-root-theme: true,
+  $disable-dark-elevation: false,
+  $primary-color: colors.$purple-500,
+  $secondary-color: colors.$pink-a-200,
+  $icon-disable-font: true,
+  $disable-rtl: true,
+  $font-family: var(--roboto, Roboto, sans-serif)
+);
